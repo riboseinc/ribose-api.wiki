@@ -139,7 +139,7 @@ objects:Array of Hashes, each representing a Space member of the Space, containi
 *Request*
 
 ```
-GET /connections
+GET /people/connections
 ```
 
 * No params needed
