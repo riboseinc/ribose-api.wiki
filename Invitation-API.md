@@ -16,7 +16,7 @@
 
 ### Invitation (to connection)
 
-#### Deleting (Cancelling)
+#### Deleting (Cancelling, only valid from inviter)
 
 *Request*
 
@@ -35,7 +35,7 @@ invalid object
 * 403
 no permission
 
-#### Accepting
+#### Accepting (only valid from invitee)
 
 *Request*
 
@@ -78,7 +78,7 @@ invalid object
 * 403
 no permission
 
-#### Rejecting
+#### Rejecting (only valid from invitee)
 
 *Request*
 
@@ -206,7 +206,7 @@ no permission
 
 ### Invitation (to Space)
 
-#### Deleting (Cancelling)
+#### Deleting (Cancelling) (only valid from inviter)
 
 *Request*
 
@@ -285,7 +285,7 @@ invalid object
 * 403
 no permission
 
-#### Resending (time throttled) (only applicable to invitations sent to non-member emails)
+#### Resending (time throttled) (only applicable to invitations sent to non-member emails) (only valid from inviter)
 
 *Request*
 
@@ -305,7 +305,7 @@ POST /invitations/to_new_member/:invitation_id/resend
       * String of error message
       * E.g.  Relax. You'll be able to resend the invitation 24 hours after your previous attempt.
 
-#### Updating pre-assigned role
+#### Updating pre-assigned role (only valid from inviter)
 
 *Request*
 
@@ -320,7 +320,7 @@ PUT /invitations/to_space/:invitation_id
   * json
 refer to Accepting above
 
-#### Rejecting (aka Ignoring)
+#### Rejecting (aka Ignoring) (only valid from invitee)
 
 *Request*
 
@@ -521,7 +521,7 @@ no permission
 
 ### Join Space Request
 
-#### Accepting
+#### Accepting (only valid from invitee)
 
 *Request*
 
@@ -581,7 +581,7 @@ invalid object
 * 403
 no permission
 
-#### Updating pre-assigned role
+#### Updating pre-assigned role (only valid from inviter)
 
 *Request*
 
