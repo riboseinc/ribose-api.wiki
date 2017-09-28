@@ -285,7 +285,7 @@ invalid object
 * 403
 no permission
 
-#### Resending (time throttled) (only applicable to invitations sent to non-member emails) (only valid from inviter)
+#### Resending (time throttled, per 24hr) (only applicable to invitations sent to non-member emails) (only valid from inviter)
 
 *Request*
 
