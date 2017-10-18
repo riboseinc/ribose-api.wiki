@@ -1,6 +1,6 @@
 ### User creation
 
-#### Checking email uniqueness (has to be `true` before proceeding)
+#### Checking email uniqueness (Skippable, but in the UI, has to be `true` before proceeding)
 
 *Request*
 
