@@ -81,7 +81,7 @@ This returns an Array of Hashes:
       * options: `%w(%d/%m/%Y %m/%d/%Y %d.%m.%Y %m.%d.%Y %Y-%m-%d)`
 * All other hashes would be Space settings, with type `'Settings::UserSpace'` (relevant to being a Space member) or `'Settings::Space'` (relevant to being a Space Admin, i.e. Space settings applied to all Space members)
 
-#### Settings
+#### Spaces
 
 *Request*
 ```
